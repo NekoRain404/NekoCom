@@ -1,0 +1,25 @@
+# Build outputs
+build/
+dist/
+
+# IDE files
+*.user
+*.swp
+*.swo
+*~
+.cache/
+.vscode/
+.idea/
+*.pro.user
+
+# Qt generated
+moc_*
+qrc_*
+ui_*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+testing/
